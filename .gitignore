@@ -1,0 +1,44 @@
+# ─── Jupyter ─────────────────────────────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# ─── Python ──────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg/
+*.egg-info/
+dist/
+build/
+.venv/
+env/
+venv/
+
+# ─── Outputs generados (regenerables desde el notebook) ──────────────────────
+# Mantener solo los PNGs de referencia que se versionan explícitamente
+# *.png    ← NO descomentar si se quieren versionar figuras de referencia
+*.svg
+*.pdf
+
+# ─── Datos de simulación FEM (grandes, regenerables) ─────────────────────────
+*.vtu
+*.vtk
+*.xdmf
+*.h5
+*.pvd
+*.pvtu
+*.npz
+*.npy
+
+# ─── Sistema operativo y editores ────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+*~
+*.swp
+.vscode/
+.idea/
+audit_log.txt
+
+# ─── Artefactos de pip mal invocado ──────────────────────────────────────────
+# (el archivo '=20.3' ya fue eliminado; esta regla previene futuros accidentes)
+=*

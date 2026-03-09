@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "Si usas este código, cita como se indica."
+type: software
+authors:
+  - family-names: Castillo-Castro
+    given-names: Daniel
+    affiliation: "Universidad Mayor, Chile"
+title: "STL Mesh Visualization: Visualización de Mallas STL para FEM/PDE"
+version: "1.0.0"
+date-released: "2026-03-08"
+url: "https://github.com/Dacastillo/PDE-Test"
+license: AGPL-3.0
+keywords:
+  - finite element method
+  - partial differential equations
+  - STL
+  - mesh visualization
+  - computational physics
+  - Python
+references:
+  - type: software
+    authors:
+      - name: "Precise Simulation Ltd."
+    title: "mesh-viewer: Python STL/OBJ CAD mesh viewers"
+    url: "https://github.com/precise-simulation/mesh-viewer"
+    license: AGPL-3.0

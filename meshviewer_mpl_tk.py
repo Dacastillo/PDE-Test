@@ -1,3 +1,16 @@
+# meshviewer_mpl_tk.py
+#
+# Source: https://github.com/precise-simulation/mesh-viewer
+# Copyright (C) 2020 Precise Simulation Ltd.
+# License: AGPL-3.0 (https://www.gnu.org/licenses/agpl-3.0.html)
+#
+# Included in this project under the terms of the AGPL-3.0 license.
+# Modifications from original (if any): none
+#
+# ── Original description ────────────────────────────────────────────────────
+# STL/OBJ Python Mesh Viewer prototype with Matplotlib/Tkinter backend.
+# Provides interactive 3D visualization of STL and OBJ mesh geometries.
+
 """STL/OBJ Python Mesh Viewer prototype with Matplotlib/Tkinter
 using a Model View Controller (MVC) design.
 

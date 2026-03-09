@@ -1,0 +1,16 @@
+# ─── Visualización de mallas STL ─────────────────────────────────────────────
+# NOTA: meshviewer_mpl_tk.py fue diseñado con matplotlib==3.2.2
+# Funciona con versiones más recientes pero puede haber cambios de comportamiento
+matplotlib>=3.5.0
+numpy>=1.20.0
+
+# ─── Procesado de mallas ─────────────────────────────────────────────────────
+numpy-stl>=3.0.0  # lectura directa de STL en NumPy
+
+# ─── Jupyter ─────────────────────────────────────────────────────────────────
+jupyter>=1.0.0
+ipykernel>=6.25.0
+
+# ─── Visualización alternativa (opcional) ────────────────────────────────────
+# pyvista>=0.42.0   # visualización 3D moderna con VTK
+# trimesh>=3.21.0   # procesamiento de mallas con licencia MIT
